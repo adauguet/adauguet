@@ -30,6 +30,10 @@ Before that, I built iOS apps in **Swift**.
 
 [**zoom-timezone-clock**](https://github.com/adauguet/zoom-timezone-clock) stamps each participant's local time on their own video, so a meeting across time zones shows who is starting their day and who should be in bed. Built with Elm and the Zoom Apps Layers API, served from Cloudflare Workers, and [published on the Zoom Marketplace](https://timezoneclock.app).
 
+#### 📇 CoRépertoire: full-stack Haskell
+
+[**notebook**](https://github.com/adauguet/notebook) is a shared address book where everyone maintains their own contact details and their contacts' address books update automatically (2020–2021). One repository, five components: a **Haskell** API (Scotty, PostgreSQL, Redis), an **Elm** web app, a hand-written **Go** CardDAV server that syncs contacts into the iPhone's native Contacts app, and native **SwiftUI** and **Jetpack Compose** apps.
+
 #### 📦 Published Elm packages
 
 - [**elm-pbkdf2**](https://package.elm-lang.org/packages/adauguet/elm-pbkdf2/latest/): PBKDF2 key derivation (RFC 2898) in pure Elm

@@ -49,7 +49,6 @@ Before that, I built iOS apps in **Swift**.
 
 - [**math-quiz**](https://github.com/adauguet/math-quiz): multiplication-table practice app, full-stack Elm with [Lamdera](https://lamdera.com)
 - [**lamdera-google-maps**](https://github.com/adauguet/lamdera-google-maps): Google Maps in Elm through Web Components ([live demo](https://lamdera-google-maps.lamdera.app/))
-- [**elm-sql-parser**](https://github.com/adauguet/elm-sql-parser): SQL parser built on a Pratt parser
 - [**elm-minesweeper**](https://github.com/adauguet/elm-minesweeper): the classic game ([play it](https://adauguet.github.io/elm-minesweeper))
 - [**advent-of-code**](https://github.com/adauguet/advent-of-code): Advent of Code solutions in Elm
 

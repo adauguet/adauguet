@@ -1,6 +1,6 @@
 ### Hi, I'm Antoine 👋
 
-Senior software engineer at [@NoRedInk](https://github.com/NoRedInk), working mostly on the backend in **Haskell** and **Ruby**, and on the frontend in **Elm**. I like typed functional programming, small focused libraries, and reading RFCs until the edge cases make sense.
+Senior Software Engineer at [@NoRedInk](https://github.com/NoRedInk), working mostly on the backend in **Haskell** and **Ruby**, and on the frontend in **Elm**. I like building stuff and typed functional programming.
 
 Before that, I built iOS apps in **Swift**.
 
@@ -21,7 +21,7 @@ Before that, I built iOS apps in **Swift**.
 | Tide predictions | Harmonic analysis of Saint-Malo's tide (constituent tables ported from UTide), calibrated on [SHOM REFMAR](https://data.shom.fr) tide gauge data |
 | Decree watcher | Daily scan of the prefecture's official gazette (PDF → `pdftotext`) to flag decrees that change the lock's service |
 | Travel times | Apple Maps Server API, both directions across the dam |
-| Ops | Daily job: tide data, decrees, App Store / Google Play reviews, one summary email |
+| Ops | Daily job: tide data, decrees, App Store / Google Play reviews |
 | iOS app | Swift |
 | Android app | Kotlin |
 | Admin | Elm |
@@ -45,6 +45,5 @@ Before that, I built iOS apps in **Swift**.
 
 #### 🤝 Open source contributions
 
-- [emersion/go-webdav#236](https://github.com/emersion/go-webdav/pull/236): serve `DAV:principal-URL` on CalDAV/CardDAV principals (Go, in review)
 - [exercism/swift](https://github.com/exercism/swift/pulls?q=is%3Apr+author%3Aadauguet+is%3Amerged): fixes to exercise instructions (merged)
-- [tadija/AEIconizer#33](https://github.com/tadija/AEIconizer/pull/33): app version check for the Sketch plugin (merged)
+- [emersion/go-webdav#236](https://github.com/emersion/go-webdav/pull/236): serve `DAV:principal-URL` on CalDAV/CardDAV principals (Go, in review)

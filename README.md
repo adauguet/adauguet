@@ -1,6 +1,6 @@
 ### Hi, I'm Antoine 👋
 
-Senior Software Engineer at [@NoRedInk](https://github.com/NoRedInk), working mostly on the backend in **Haskell** and **Ruby**, and on the frontend in **Elm**. I like building stuff and typed functional programming.
+Senior Software Engineer at [@NoRedInk](https://github.com/NoRedInk), working mostly on the backend in **Haskell**, **Ruby** and **Rust**, and on the frontend in **Elm**. I like building stuff and typed functional programming.
 
 Before that, I built iOS apps in **Swift**.
 

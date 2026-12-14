@@ -10,8 +10,9 @@ Before that, I built iOS apps in **Swift**.
 [App Store](https://apps.apple.com/fr/app/%C3%A9cluse/id1243391144) (4.2★, 43 ratings) · [Google Play](https://play.google.com/store/apps/details?id=com.adauguet.ecluse) · source is private, happy to walk through it.
 
 <p>
-  <img src="img/ecluse-now.png" width="220" alt="Écluse: next possible bridge lift and live travel times across the dam">
-  <img src="img/ecluse-forecasts.png" width="220" alt="Écluse: hourly forecasts of bridge lifts">
+  <img src="img/ecluse-now.jpg" width="220" alt="Écluse: whether the bridge may lift now, with live travel times across the dam">
+  <img src="img/ecluse-forecasts.png" width="220" alt="Écluse: hourly forecasts of bridge lifts, with low tide hints">
+  <img src="img/ecluse-info.png" width="220" alt="Écluse: data sources and the travel time measurement points">
 </p>
 
 | Component | Stack |
